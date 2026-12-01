@@ -51,7 +51,7 @@ export const portfolioData = {
       location: "Boumerdès, Algeria",
       period: "2025 – Present",
       points: [
-        "Lead the cybersecurity department and teach threat mitigation fundamentals to 23 students through hands-on workshops.",
+        "Lead the cybersecurity department; designed the syllabus and ran 10+ hands-on workshops on threat mitigation for 23 active members.",
       ],
     },
   ],
@@ -107,53 +107,62 @@ export const portfolioData = {
     {
       title: "firewall-warden: Deterministic Firewall for AI Agent Tool Calls",
       description:
-        "Open-source Node.js firewall that vets every agent tool call with a deterministic classifier (25 threat families) and policy engine, returning allow/block verdicts in ~58µs. Includes MCP proxy and cross-call taint tracking.",
+        "Offline firewall and MCP proxy that intercepts dangerous tool calls in multi-agent systems (LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Heuristic risk classification, homoglyph normalization and cross-call taint tracking — 100% recall/precision on a 298-sample, 25-family attack corpus with ~58µs verdicts.",
       tags: ["AI Security", "Node.js", "MCP", "Agentic Systems"],
       link: "https://github.com/benoumessad-mohamed-el-amine/firewall-warden",
     },
     {
-      title: "SilentFracture: SOAR Platform",
+      title: "NetSpector Pro: Offline PCAP & Network Log Triage",
       description:
-        "Real-time log ingestion pipelines with automated containment scripts for threat remediation, built as part of a 4-person team.",
-      tags: ["SOAR", "Security", "Python", "Automation"],
-      link: "https://github.com/benoumessad-mohamed-el-amine",
+        "Zero-dependency Python forensic triage engine with 12 automated detectors (C2 beaconing, credential sniffing, lateral movement, exfiltration, DGA/entropy, TCP state auditing), Kill Chain timelines and STIX 2.1 export.",
+      tags: ["Network Forensics", "PCAP", "Python", "STIX"],
+      link: "https://github.com/benoumessad-mohamed-el-amine/NetSpector-Pro",
     },
     {
-      title: "NetSpectorPro: Automated PCAP & Network Log Triage",
+      title: "Network Guardian: ML-Based IDS Dashboard",
       description:
-        "Client-side open-source triage tool with statistical C2 beaconing detection, Shannon entropy analysis and TCP state auditing.",
-      tags: ["Network Security", "PCAP", "Python", "Open Source"],
-      link: "https://github.com/benoumessad-mohamed-el-amine/NetSpector-Pro",
+        "Full-stack NIDS with live Scapy packet capture and a two-tier hierarchical Random Forest (anomaly detection, then port scan / SYN flood / DDoS / brute-force classifiers). Django REST backend with a React/TypeScript live dashboard.",
+      tags: ["NIDS", "Scikit-learn", "Django", "React"],
+      link: "https://github.com/benoumessad-mohamed-el-amine/network-guardian-dashboard",
+    },
+    {
+      title: "SilentFracture: SOAR Platform",
+      description:
+        "Security orchestration, automation & response platform for centralized alert triage and automated containment, built in a 38-hour sprint at InnoByte 2.0 by a team of 4. Led backend implementation and system design.",
+      tags: ["SOAR", "Security", "Python", "Automation"],
+    },
+    {
+      title: "File Integrity Monitor (FIM)",
+      description:
+        "Linux host-based FIM combining real-time inotify hooks, auditd kernel events for user/process attribution and cryptographic hash baselines.",
+      tags: ["Linux", "Bash", "auditd", "Host Security"],
+      link: "https://github.com/benoumessad-mohamed-el-amine/file-monitoring-integrity-FIM-",
     },
     {
       title: "Product Intelligence System: Multi-Agent Market Analysis",
       description:
         "LangGraph/LangChain multi-agent pipeline that parses unstructured product PDFs to generate market viability and pricing models.",
       tags: ["LangGraph", "LangChain", "Multi-Agent", "AI"],
-      link: "https://github.com/benoumessad-mohamed-el-amine",
     },
   ],
   aiResearch: [
     {
-      title: "Shellmates mini CTF — 3rd Place Overall",
+      title: "Shellmates miniCTF (2025) — 3rd Place Overall",
       description:
-        "Competed in Shellmates mini CTF at ESI Algiers, placing 3rd overall across all challenge categories.",
+        "Competed in the Shellmates miniCTF at ESI Algiers, placing 3rd overall across all challenge categories.",
       tags: ["CTF", "Security", "Competitive"],
-      link: "#",
     },
     {
       title: "InnoByte 2.0 — SecDevOps Hackathon Finalist",
       description:
         "Finalist at InnoByte 2.0 hackathon at ESTIN Béjaïa, competing in the SecDevOps track.",
       tags: ["Hackathon", "SecDevOps", "Finalist"],
-      link: "#",
     },
     {
       title: "Hackini 2.0 — Pentest CTF Competitor",
       description:
         "Competed in Hackini 2.0 pentest-focused CTF at ESI Algiers, applying offensive security skills in a competitive environment.",
       tags: ["CTF", "Pentesting", "Offensive Security"],
-      link: "#",
     },
   ],
   languages: [
