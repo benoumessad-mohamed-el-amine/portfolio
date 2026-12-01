@@ -123,7 +123,7 @@ export const portfolioData = {
       description:
         "Client-side open-source triage tool with statistical C2 beaconing detection, Shannon entropy analysis and TCP state auditing.",
       tags: ["Network Security", "PCAP", "Python", "Open Source"],
-      link: "https://github.com/benoumessad-mohamed-el-amine",
+      link: "https://github.com/benoumessad-mohamed-el-amine/NetSpector-Pro",
     },
     {
       title: "Product Intelligence System: Multi-Agent Market Analysis",
